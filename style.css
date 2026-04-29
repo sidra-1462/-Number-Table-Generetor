@@ -1,0 +1,54 @@
+.main{
+    background-color: rgb(254, 255, 255);
+    width: 400px;
+    border:none;
+    padding: 31px;
+    height: 220px;
+}
+.container{
+
+   
+    box-shadow: 0 0 10px rgb(255, 146, 146);
+   margin-top: 160px;
+   width: fit-content;
+    border:none;
+    margin-left: 390px;
+}
+#generate{
+    font-size: 17px;
+    border: none;
+   background-color:  rgba(199, 196, 196, 0.985);
+   padding: 10px 15px;
+     border-radius: 8px;
+   background-color: rgb(255, 171, 196);
+  
+
+}
+#generate:hover {
+    cursor: pointer;
+    border-radius: 12px;
+background-color: rgb(253, 158, 190);
+
+     font-weight: bold;
+}
+#table{
+   font-size: 20px;
+   color: black;
+   border: none;
+   background-color:  rgba(255, 255, 255, 0.985);
+   padding: 5px 5px;
+   box-shadow: 3px 2px  2px 3px rgb(245, 223, 255);
+   text-align: center;
+       border-radius: 9px;
+       cursor: pointer;
+}
+#range{
+    font-size: 20px;
+   color: black;
+   border: none;
+   background-color:  rgba(255, 255, 255, 0.985);
+   padding: 5px 5px;
+   box-shadow: 3px 2px  2px 3px rgb(245, 223, 255);
+   text-align: center;
+       border-radius: 9px;
+}
